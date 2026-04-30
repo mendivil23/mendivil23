@@ -1,51 +1,48 @@
-# Hi, I'm Alejandro Mendivil
+![Profile banner](assets/profile-banner.svg)
 
-I build Python automation and backend systems that remove repetitive work for operations, HR, and back-office teams.
+# Alejandro Mendivil
 
-My work usually combines:
+Automation and Backend Engineer for operations teams.
 
-- Python automation
-- Selenium for authenticated workflows
-- API integrations
-- Google Sheets reporting
-- FastAPI or Flask services for maintainable internal tools
+I build Python automation systems that remove repetitive work, sync data across portals and APIs, and turn fragile internal workflows into reliable tools.
 
-## What I focus on
+## What I help teams with
 
-- Automating recurring reports and operational workflows
-- Syncing data from web portals and APIs into Google Sheets
-- Building lightweight backend services around automation processes
-- Turning fragile manual tasks into repeatable systems
+- Authenticated browser automation with Python and Selenium
+- API integrations for CRM, HR, scheduling, and internal systems
+- Google Sheets pipelines for reporting and operations visibility
+- FastAPI or Flask services that package automation into maintainable backends
+- Data cleanup, transformation, and recurring reporting workflows
 
-## Featured repositories
+## Selected work
 
-- [`automation-control-center`](https://github.com/mendivil23/automation-control-center)  
-  FastAPI-based service for running and monitoring business automations.
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [`automation-control-center`](https://github.com/mendivil23/automation-control-center) | A FastAPI service for running recurring automations and writing normalized outputs to a Sheets-style destination | Python, FastAPI, APIs, Google Sheets |
+| [`portal-sync-bot`](https://github.com/mendivil23/portal-sync-bot) | A Selenium-oriented workflow for authenticated portal extraction, normalization, deduplication, and spreadsheet sync | Python, Selenium, browser automation |
+| [`ops-reporting-pipeline`](https://github.com/mendivil23/ops-reporting-pipeline) | A reporting pipeline that transforms operational data into CSV and Markdown deliverables for stakeholders | Python, reporting, data pipelines |
 
-- [`portal-sync-bot`](https://github.com/mendivil23/portal-sync-bot)  
-  Authenticated browser automation workflow with Selenium-oriented architecture.
+## Why clients hire me
 
-- [`ops-reporting-pipeline`](https://github.com/mendivil23/ops-reporting-pipeline)  
-  Reporting pipeline that transforms raw operational data into structured outputs.
+- I design for reliability, maintainability, and clear outputs, not just a script that works once.
+- I am comfortable owning a workflow end to end: requirements, implementation, documentation, and handoff.
+- I think in business processes and operational risk, not only in code.
+
+## Current focus
+
+I am building public portfolio work around:
+
+- automation services
+- internal tools
+- reporting pipelines
+- portal-to-spreadsheet sync workflows
 
 ## Tech stack
 
 `Python` `Selenium` `FastAPI` `Flask` `REST APIs` `Google Sheets API` `Automation` `Data Pipelines`
 
-## Current goal
-
-I’m focused on building reliable automation systems that help teams save time, reduce manual errors, and improve visibility across operations.
-
-## Availability
-
-Open to freelance and contract work in:
-
-- workflow automation
-- internal tools
-- reporting pipelines
-- API integrations
-
 ## Contact
 
 - GitHub: [mendivil23](https://github.com/mendivil23)
 - Email: alejandromendivil01@gmail.com
+- Availability: open to freelance and contract work
