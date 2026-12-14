@@ -1,0 +1,6 @@
+[
+  {"model":"workboard.issue","pk":1,"fields":{"title":"CSV totals omit the last row","status":"open","severity":"high"}},
+  {"model":"workboard.issue","pk":2,"fields":{"title":"Empty reports show a generic error","status":"in_review","severity":"medium"}},
+  {"model":"workboard.issue","pk":3,"fields":{"title":"Duplicate notification on refresh","status":"resolved","severity":"high"}},
+  {"model":"workboard.issue","pk":4,"fields":{"title":"Filter label is unclear on mobile","status":"open","severity":"low"}}
+]

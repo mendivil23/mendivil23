@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QA Issue Board</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff5f8;color:#182f40;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:55rem;margin:auto;padding:3rem 1.25rem} header{color:#fff;background:#12425a;border-radius:1rem;padding:1.5rem 2rem}
+h1{margin:.2rem 0;font-size:clamp(1.8rem,6vw,2.6rem)} header p{margin:.4rem 0}.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#b7edf1}
+form{display:flex;flex-wrap:wrap;gap:1rem;align-items:end;margin:1.5rem 0} label{display:grid;gap:.2rem;font-weight:600}
+select,button{font:inherit;min-height:2.5rem;padding:.3rem .55rem;border:1px solid #36566a;border-radius:.4rem;color:#182f40;background:#fff}
+button{background:#12425a;color:#fff;cursor:pointer}a{color:#0a466d}ol{list-style:none;padding:0;display:grid;gap:.75rem}
+li,.empty,.error{background:#fff;border-radius:.6rem;padding:.85rem 1rem;border:1px solid #b9cdd7}
+li strong{display:block}.error{border-color:#973030;color:#742222}.tag{font-size:.9rem;color:#375165}
+</style></head>
+<body><main><header><p class="eyebrow">Django portfolio demo</p><h1>QA Issue Board</h1><p>Browse fictional bug reports and filter them by status and severity.</p></header>
+<form method="get">
+<label>Status<select name="status"><option value="">All statuses</option>{% for value, label in statuses %}<option value="{{ value }}"{% if selected.status == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+<label>Severity<select name="severity"><option value="">All severities</option>{% for value, label in severities %}<option value="{{ value }}"{% if selected.severity == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+<button type="submit">Apply filters</button><a href="/">Clear filters</a>
+</form>
+{% if error %}<p class="error" role="alert">{{ error }}</p>
+{% else %}<h2>Issue list ({{ issues|length }})</h2>
+{% if issues %}<ol>{% for issue in issues %}<li><strong>{{ issue.title }}</strong><span class="tag">{{ issue.get_status_display }} · {{ issue.get_severity_display }}</span></li>{% endfor %}</ol>
+{% else %}<p class="empty">No issues match these filters.</p>{% endif %}
+{% endif %}
+<p><a href="{% url 'issue_list' %}">View the JSON API</a></p></main></body></html>

@@ -6,7 +6,15 @@
 
 I build internal tools that turn manual operations into repeatable workflows: ingest records, validate and transform them, and deliver results through APIs, spreadsheets, or reports. These public samples use mock or synthetic data, not employer systems or records.
 
-**Start here:** [Backend API](#1-automation-control-center) · [Data validation and QA](#2-portal-sync-bot) · [Reporting output](#3-ops-reporting-pipeline)
+**Start here:** [Django and QA demo](#django--qa-issue-board) · [Backend API](#1-automation-control-center) · [Data validation and QA](#2-portal-sync-bot) · [Reporting output](#3-ops-reporting-pipeline)
+
+## Django & QA Issue Board
+
+**Django · SQLite · JSON API · functional tests**
+
+A practice demo with a filterable issue board, a JSON endpoint, and nine automated tests covering invalid filters, empty results, and unsupported writes. Uses fictional issues and is documented as an AI-assisted sample, separate from professional experience.
+
+[Project and setup](https://github.com/mendivil23/mendivil23/tree/main/projects/django-qa-issue-board) · [QA test plan](https://github.com/mendivil23/mendivil23/blob/main/projects/django-qa-issue-board/QA.md) · [Automated tests](https://github.com/mendivil23/mendivil23/blob/main/projects/django-qa-issue-board/workboard/tests.py)
 
 ## 1. Automation Control Center
 
